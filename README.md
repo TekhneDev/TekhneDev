@@ -14,16 +14,16 @@ I'm Carla Braga, a.k.a. **TekhneDev**. I work with machine learning, data and au
 
 I'm the person who audits the data *before* trusting the model. Then I write the tests.
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="" width="25" height="25" /> Things I put in production
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="" width="25" height="25" /> Selected work in production
 
 <p align="center">
-<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/gemeo-digital-de-bombas/"><img src=".github/assets/card-pump.svg" width="410" alt="Pump digital twin: R² 0.793 forecasting hourly flow for three pumps of about 3,000 kW" /></a>
-<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/hidroflux/"><img src=".github/assets/card-hidroflux.svg" width="410" alt="HidroFlux: 10 water supply systems modeled, with 70% less peak memory" /></a>
-<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/pgoq-labs/"><img src=".github/assets/card-labs.svg" width="410" alt="PGOQ Labs: 2.79 million rows audited, then 12 dashboards live in about 70 days" /></a>
-<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/pgoq-reports/"><img src=".github/assets/card-reports.svg" width="410" alt="PGOQ Reports: water quality reports with nothing assembled by hand, and indices matching the official table" /></a>
+<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/gemeo-digital-de-bombas/"><img src=".github/assets/card-pump.svg" width="412" alt="Pump digital twin, predictive maintenance. R² of 0.793 on the test set, three pumps of about 3,000 kW each, 57 tests in phase two" /></a>
+<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/hidroflux/"><img src=".github/assets/card-hidroflux.svg" width="412" alt="HidroFlux, hydraulic network modeling. 10 water supply systems, a reproducible 10-step pipeline, 70% less peak memory" /></a>
+<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/pgoq-labs/"><img src=".github/assets/card-labs.svg" width="412" alt="PGOQ Labs, data platform for a water lab. 2.79 million rows audited, 12 dashboards in production, live in about 70 days" /></a>
+<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/pgoq-reports/"><img src=".github/assets/card-reports.svg" width="412" alt="PGOQ Reports, regulatory report automation. Two indices match the official table, DOCX and PDF in the official layout, no manual steps" /></a>
 </p>
 
-<p align="center">Click a card for the full story (in Portuguese). HidroFlux and both PGOQ projects share <b>more than 1,700 automated tests</b>.</p>
+<p align="center"><b>1,700+ automated tests</b> across HidroFlux, PGOQ Labs and PGOQ Reports.<br>Select a card to read the case study (in Portuguese).</p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" alt="" width="25" height="25" /> My open lab
 
