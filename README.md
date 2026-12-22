@@ -35,6 +35,15 @@ I'm the person who audits the data *before* trusting the model. Then I write the
 | 📰 | **[Querido Diário](https://github.com/okfn-brasil/querido-diario)** opens up Brazil's official gazettes. I have two fixes under review: [#1588](https://github.com/okfn-brasil/querido-diario/pull/1588) and [#1589](https://github.com/okfn-brasil/querido-diario/pull/1589). |
 | 🌹 | **[night-rose](https://github.com/TekhneDev/night-rose)** and **[pink-heart](https://github.com/TekhneDev/pink-heart)**, because code can also just be pretty. |
 
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Memo.png" alt="" width="25" height="25" /> Writing
+
+I write articles for **Medium** and **DEV Community**, turning what I learn about data, machine learning and automation into something other people can use. Follow along to catch the next one.
+
+<p align="center">
+<a href="https://medium.com/@tekhnedev"><img src="https://img.shields.io/badge/Medium-008A57?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="https://dev.to/tekhnedev"><img src="https://img.shields.io/badge/DEV_Community-3B49DF?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community" /></a>
+</p>
+
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Technologist%20Medium-Light%20Skin%20Tone.png" alt="" width="25" height="25" /> My stack
 
 <p align="center">
