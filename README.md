@@ -1,4 +1,4 @@
-<img src=".github/assets/hero.svg" width="100%" alt="Hey, I'm Carla. Data Scientist in Brasília, Brazil. Animated scene: Carla rides a motorcycle along a data chart, with Jorge the cat on the back seat." />
+<img src=".github/assets/hero.svg" width="100%" alt="Hey, I'm Carla. Data Scientist in Brasília, Brazil. Animated technical drawing: Carla, blonde hair flowing from her helmet, rides a motorcycle through Brasília with Jorge the cat. The road is a time series, observed behind her and forecast ahead." />
 
 <p align="center">
 <a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/"><img src="https://img.shields.io/badge/Portfolio-b79bff?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio" /></a>
