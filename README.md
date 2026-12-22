@@ -1,51 +1,66 @@
-<!-- <img src="./.github/assets/carla_braga.png" /> -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg" />
+  <img src=".github/assets/banner-light.svg" alt="Carla Braga, Data Scientist. Machine learning for water and engineering." width="100%" />
+</picture>
 
-<h1 align="left">👋 Hey, What's up?</h1>
+I turn messy operational data into systems people rely on: predictive maintenance for pumps, hydraulic models of water networks, and regulatory reports that generate themselves. I audit the data before I model it, and I ship with tests.
 
-###
+Currently a Data Scientist at Concremat, in Brasília, Brazil, working on water supply projects.
 
-[![Twitter _staticvoid](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&link=https://x.com/tekhnedev)](https://x.com/tekhnedev)
-[![Linkedin: carlabraga](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&link=https://www.linkedin.com/in/carlamabraga/)](https://www.linkedin.com/in/carlamabraga/)
-[![Instagram: tekhnedev](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tekhnedev/#)
-[![Email](https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tekhnedev@outlook.com)
+**[Portfolio](https://tekhnedev.github.io/portofolio-developer-automation-cientista/)** · **[LinkedIn](https://www.linkedin.com/in/carlamabraga/)** · **[Email](mailto:tekhnedev@outlook.com)**
 
+## In production
 
-My name is Carla Braga A.K.A TekhneDev. I'm now a Data Scientist from Brazil, currently living in Brasília! I'm working mostly with ML, Big Data, SQL, and... Well, basically anything techy you put in front of me! 
+The code is private, so each project links to a case study (in Portuguese).
 
-I truly love researching and use that knowledge in work. I'm a Data Analist since 2023, when I was in college. Now I have degrees in computer science, systems analysis and development, a mba in data science and I am currently pursuing a degree in mechatronics engineering.
+| Project | Problem | Result |
+| :-- | :-- | :-- |
+| **[Pump digital twin](https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/gemeo-digital-de-bombas/)** | Predictive maintenance for three ~3,000 kW pumps, with sensor data scattered across sources | LightGBM forecasts hourly flow with **R² 0.793** on the test set and feeds a degradation alarm |
+| **[HidroFlux](https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/hidroflux/)** | Hydraulic models depended on 9 manual notebooks | One reproducible pipeline models **10 water supply systems**, with **70% less** peak memory |
+| **[PGOQ Labs](https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/pgoq-labs/)** | A lab database with 2.79 million rows and no declared foreign keys | Audited, consolidated and live in about **70 days**, with **12 dashboards** |
+| **[PGOQ Reports](https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/pgoq-reports/)** | Water quality reports assembled by hand in a regulated process | Generated end to end, with indices **identical to the official table** |
 
-<h2 align="left">About me</h2>
+I set the quality standard for HidroFlux, PGOQ Labs and PGOQ Reports: **more than 1,700 automated tests**, plus continuous integration.
 
-###
+## Open research and code
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Hand%20with%20Fingers%20Splayed%20Light%20Skin%20Tone.png" alt="Hand with Fingers Splayed Light Skin Tone" width="25" height="25" /> Hi again! Nice to meet you, you can call me Carla. 
-<br />
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" alt="Brain" width="25" height="25" /> My current goal is to become a Senior Data Scientist.<br />
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Technologist%20Medium-Light%20Skin%20Tone.png" alt="Woman Technologist Medium-Light Skin Tone" width="25" height="25" /> My main stack is ML and Automation.
-<br />
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Medium-Light%20Skin%20Tone.png" alt="Woman Medium-Light Skin Tone" width="25" height="25" /> I always try to be a polite and respectful person, and I love interacting with new people and sharing my story.
-<br />
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Teacher%20Medium-Light%20Skin%20Tone.png" alt="Woman Teacher Medium-Light Skin Tone" width="25" height="25" /> Besides studying and working, I try to publish some articles on sites like Medium and DEV Community.
+**[rag-leis](https://github.com/TekhneDev/rag-leis)**: question answering over three Brazilian laws that cites the article behind each answer. I wrote the answer key before the system. The best retrieval setup found the right article in the top 5 for 94% of questions, up from 85%, on a 34-question development set. Hybrid search, the obvious idea, dropped it to 56%, and the repo documents that too.<br>
+`Python` `FAISS` `bge-m3` `Ollama` `Streamlit`
 
-###
+**[fraud-drift-fairness](https://github.com/TekhneDev/fraud-drift-fairness)**: does a fraud model stay accurate *and* fair across age groups as applicants change month by month? Compares seven update policies on a public dataset of 1 million bank account applications. Drift detectors, model and metrics are written from scratch.<br>
+`Java 21` `ADWIN` `Page-Hinkley` `Fairness metrics`
 
-## &nbsp;My Stack
+**[semaforo-inteligente-fuzzy](https://github.com/TekhneDev/semaforo-inteligente-fuzzy)**: a fuzzy logic controller that sets green light duration from traffic density and waiting time.<br>
+`Python` `scikit-fuzzy`
 
-<img src="https://skillicons.dev/icons?i=vscode,azure,anaconda,tensorflow,py,flask,vue,pycharm,git,docker,linux,mysql,postgres&theme=dark" />
+**[Querido Diário](https://github.com/okfn-brasil/querido-diario)**, by Open Knowledge Brasil: I have two fixes under review in this project that opens up Brazil's official gazettes ([#1588](https://github.com/okfn-brasil/querido-diario/pull/1588), [#1589](https://github.com/okfn-brasil/querido-diario/pull/1589)).<br>
+`Python` `Scrapy`
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=TekhneDev&theme=dracula&hide_border=true" alt="GitHub Streak" /></a>
+**[bewear](https://github.com/TekhneDev/bewear)**: a full-stack fashion store with login, cart and Stripe checkout. [See it live](https://bewear.onrender.com).<br>
+`Next.js` `TypeScript` `PostgreSQL`
 
-###
+## Toolbox
 
-## Fun facts
+| Area | Tools and methods |
+| :-- | :-- |
+| **Machine learning** | scikit-learn, LightGBM, XGBoost, Optuna |
+| **Statistics** | hypothesis testing, bootstrap, CUSUM, time series |
+| **Data engineering** | Python, SQL, pandas, SQL Server, PostgreSQL, MySQL, SCADA |
+| **Networks and geodata** | NetworkX, GeoPandas, EPANET |
+| **BI and automation** | Power BI, DAX, Power Query, Power Automate, SharePoint |
+| **Delivery** | FastAPI, Flask, Streamlit, Docker, pytest, GitHub Actions |
 
-- I love photography, you can check my non-profit hobbyst work on [Vsco](https://vsco.co/carlammariana/gallery).
-- I am gearhead, lol, and I **love** riding motorcycles!
-- I **absolutely** love all sorts of animals, I have one amazing cat, his name is Jorge, had dogs, fish, birds, and other stuff as well!
-- I'm an adult with a late-diagnose of ADHD and CAPD and which makes my life not very easy, especially for creating things.
+## Background
 
-###
+- **MBA in Artificial Intelligence, Data Science and Big Data**, PUC-RS
+- **BSc in Computer Science**, UDF
+- **Degree in Systems Analysis and Development**, UAM
+- Before Concremat: data analysis intern at EBSERH, where I led Power BI dashboards covering equipment across 41 university hospitals
 
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/HBfRwUx1OUxySiu27N/giphy.gif"  />
-</div>
+## Away from the keyboard
+
+I ride motorcycles, [take photographs](https://vsco.co/carlammariana/gallery), and answer to a cat named Jorge.
+
+---
+
+Working on a hard data problem? **[Write to me](mailto:tekhnedev@outlook.com)**, in English or Portuguese.

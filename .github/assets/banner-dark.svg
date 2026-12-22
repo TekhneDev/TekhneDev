@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Carla Braga, Data Scientist</title>
+<desc id="d">Illustration of a signal that drifts out of its control band and is flagged.</desc>
+<style>
+text{font-family:"Segoe UI",-apple-system,"Helvetica Neue",Arial,sans-serif}
+.s{stroke-dasharray:3000;animation:d 3.2s ease-out both}
+.a{animation:f .5s 2.7s ease-out both}
+@keyframes d{from{stroke-dashoffset:3000}to{stroke-dashoffset:0}}
+@keyframes f{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.s,.a{animation:none}}
+</style>
+<rect width="1200" height="300" rx="14" fill="#0B1F2A"/>
+<text x="56" y="136" font-size="76" font-weight="700" letter-spacing="-2" fill="#F2F8FA">Carla Braga</text>
+<text x="59" y="184" font-size="31" fill="#F2F8FA">Data Scientist</text>
+<text x="59" y="226" font-size="24" fill="#93B0BD">Machine learning for water and engineering</text>
+<rect x="640" y="114" width="510" height="72" fill="#14323F"/>
+<line x1="640" x2="1150" y1="150" y2="150" stroke="#93B0BD" stroke-opacity=".5" stroke-dasharray="3 6"/>
+<polyline class="s" points="640.0,147.2 645.4,155.6 650.7,147.5 656.1,146.5 661.5,139.8 666.8,147.7 672.2,162.2 677.6,154.7 682.9,161.4 688.3,152.7 693.7,154.3 699.1,152.0 704.4,131.7 709.8,159.4 715.2,155.6 720.5,155.5 725.9,131.4 731.3,130.8 736.6,140.2 742.0,144.8 747.4,153.4 752.7,149.5 758.1,155.7 763.5,142.9 768.8,153.4 774.2,154.3 779.6,142.7 784.9,168.9 790.3,156.1 795.7,163.2 801.1,143.2 806.4,141.9 811.8,146.2 817.2,148.8 822.5,157.0 827.9,152.7 833.3,145.1 838.6,139.5 844.0,144.3 849.4,163.4 854.7,141.1 860.1,152.7 865.5,154.7 870.8,133.6 876.2,150.5 881.6,164.4 886.9,127.8 892.3,146.5 897.7,148.8 903.1,141.0 908.4,155.5 913.8,149.3 919.2,133.9 924.5,159.1 929.9,157.4 935.3,160.4 940.6,165.8 946.0,154.0 951.4,151.3 956.7,138.0 962.1,161.4 967.5,150.2 972.8,154.2 978.2,147.6 983.6,153.2 988.9,160.3 994.3,182.6 999.7,148.4 1005.1,157.0 1010.4,177.9 1015.8,193.5 1021.2,186.3 1026.5,161.3 1031.9,156.8 1037.3,190.7 1042.6,181.0 1048.0,179.1 1053.4,204.5 1058.7,208.1 1064.1,200.0 1069.5,203.3 1074.8,207.7 1080.2,222.7 1085.6,214.3 1090.9,215.5 1096.3,218.1 1101.7,197.1 1107.1,230.8 1112.4,229.5 1117.8,227.1 1123.2,201.9 1128.5,218.9 1133.9,237.5 1139.3,210.6 1144.6,230.8 1150.0,246.3" fill="none" stroke="#5CC8E0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="a"><line x1="1053.4" x2="1053.4" y1="78" y2="204.5" stroke="#FF8A66" stroke-width="2"/>
+<circle cx="1053.4" cy="204.5" r="8" fill="#FF8A66"/>
+<text x="1053.4" y="66" text-anchor="middle" font-size="22" font-weight="600" fill="#FF8A66">drift detected</text></g>
+</svg>
