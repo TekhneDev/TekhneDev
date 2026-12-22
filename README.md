@@ -1,66 +1,66 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg" />
-  <img src=".github/assets/banner-light.svg" alt="Carla Braga, Data Scientist. Machine learning for water and engineering." width="100%" />
-</picture>
+<img src=".github/assets/hero.svg" width="100%" alt="Hey, I'm Carla. Data Scientist in Brasília, Brazil. Animated scene: Carla rides a motorcycle along a data chart, with Jorge the cat on the back seat." />
 
-I turn messy operational data into systems people rely on: predictive maintenance for pumps, hydraulic models of water networks, and regulatory reports that generate themselves. I audit the data before I model it, and I ship with tests.
+<p align="center">
+<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/"><img src="https://img.shields.io/badge/Portfolio-b79bff?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/carlamabraga/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/tekhnedev"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
+<a href="https://www.instagram.com/tekhnedev/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:tekhnedev@outlook.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+</p>
 
-Currently a Data Scientist at Concremat, in Brasília, Brazil, working on water supply projects.
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand%20Light%20Skin%20Tone.png" alt="" width="25" height="25" /> What's up?
 
-**[Portfolio](https://tekhnedev.github.io/portofolio-developer-automation-cientista/)** · **[LinkedIn](https://www.linkedin.com/in/carlamabraga/)** · **[Email](mailto:tekhnedev@outlook.com)**
+I'm Carla Braga, a.k.a. **TekhneDev**. I work with machine learning, data and automation at Concremat, mostly on water: pumps that warn you before they wear out, maps of pipes that become simulations, and reports that write themselves.
 
-## In production
+I'm the person who audits the data *before* trusting the model. Then I write the tests.
 
-The code is private, so each project links to a case study (in Portuguese).
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="" width="25" height="25" /> Things I put in production
 
-| Project | Problem | Result |
-| :-- | :-- | :-- |
-| **[Pump digital twin](https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/gemeo-digital-de-bombas/)** | Predictive maintenance for three ~3,000 kW pumps, with sensor data scattered across sources | LightGBM forecasts hourly flow with **R² 0.793** on the test set and feeds a degradation alarm |
-| **[HidroFlux](https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/hidroflux/)** | Hydraulic models depended on 9 manual notebooks | One reproducible pipeline models **10 water supply systems**, with **70% less** peak memory |
-| **[PGOQ Labs](https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/pgoq-labs/)** | A lab database with 2.79 million rows and no declared foreign keys | Audited, consolidated and live in about **70 days**, with **12 dashboards** |
-| **[PGOQ Reports](https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/pgoq-reports/)** | Water quality reports assembled by hand in a regulated process | Generated end to end, with indices **identical to the official table** |
+<p align="center">
+<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/gemeo-digital-de-bombas/"><img src=".github/assets/card-pump.svg" width="410" alt="Pump digital twin: R² 0.793 forecasting hourly flow for three pumps of about 3,000 kW" /></a>
+<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/hidroflux/"><img src=".github/assets/card-hidroflux.svg" width="410" alt="HidroFlux: 10 water supply systems modeled, with 70% less peak memory" /></a>
+<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/pgoq-labs/"><img src=".github/assets/card-labs.svg" width="410" alt="PGOQ Labs: 2.79 million rows audited, then 12 dashboards live in about 70 days" /></a>
+<a href="https://tekhnedev.github.io/portofolio-developer-automation-cientista/projetos/pgoq-reports/"><img src=".github/assets/card-reports.svg" width="410" alt="PGOQ Reports: water quality reports with nothing assembled by hand, and indices matching the official table" /></a>
+</p>
 
-I set the quality standard for HidroFlux, PGOQ Labs and PGOQ Reports: **more than 1,700 automated tests**, plus continuous integration.
+<p align="center">Click a card for the full story (in Portuguese). HidroFlux and both PGOQ projects share <b>more than 1,700 automated tests</b>.</p>
 
-## Open research and code
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" alt="" width="25" height="25" /> My open lab
 
-**[rag-leis](https://github.com/TekhneDev/rag-leis)**: question answering over three Brazilian laws that cites the article behind each answer. I wrote the answer key before the system. The best retrieval setup found the right article in the top 5 for 94% of questions, up from 85%, on a 34-question development set. Hybrid search, the obvious idea, dropped it to 56%, and the repo documents that too.<br>
-`Python` `FAISS` `bge-m3` `Ollama` `Streamlit`
+| | Project |
+| :-: | :-- |
+| ⚖️ | **[rag-leis](https://github.com/TekhneDev/rag-leis)** answers questions about Brazilian law and cites the article. The right article lands in the top 5 for **94%** of questions, up from 85% (34-question development set). The "obvious" upgrade dropped it to 56%, and I published that too. |
+| 🕵️‍♀️ | **[fraud-drift-fairness](https://github.com/TekhneDev/fraud-drift-fairness)** asks if a fraud model stays accurate *and* fair as people change. Seven strategies, 1 million applications, drift detectors written from scratch in Java. |
+| 🚦 | **[semaforo-inteligente-fuzzy](https://github.com/TekhneDev/semaforo-inteligente-fuzzy)** is a traffic light that decides with fuzzy logic. |
+| 📰 | **[Querido Diário](https://github.com/okfn-brasil/querido-diario)** opens up Brazil's official gazettes. I have two fixes under review: [#1588](https://github.com/okfn-brasil/querido-diario/pull/1588) and [#1589](https://github.com/okfn-brasil/querido-diario/pull/1589). |
+| 🌹 | **[night-rose](https://github.com/TekhneDev/night-rose)** and **[pink-heart](https://github.com/TekhneDev/pink-heart)**, because code can also just be pretty. |
 
-**[fraud-drift-fairness](https://github.com/TekhneDev/fraud-drift-fairness)**: does a fraud model stay accurate *and* fair across age groups as applicants change month by month? Compares seven update policies on a public dataset of 1 million bank account applications. Drift detectors, model and metrics are written from scratch.<br>
-`Java 21` `ADWIN` `Page-Hinkley` `Fairness metrics`
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Technologist%20Medium-Light%20Skin%20Tone.png" alt="" width="25" height="25" /> My stack
 
-**[semaforo-inteligente-fuzzy](https://github.com/TekhneDev/semaforo-inteligente-fuzzy)**: a fuzzy logic controller that sets green light duration from traffic density and waiting time.<br>
-`Python` `scikit-fuzzy`
+<p align="center">
+<img src="https://skillicons.dev/icons?i=py,sklearn,tensorflow,anaconda,postgres,mysql,fastapi,flask,java,ts,vue,nuxt,docker,linux,git,githubactions,azure,vscode&theme=dark&perline=9" alt="Python, scikit-learn, TensorFlow, Anaconda, PostgreSQL, MySQL, FastAPI, Flask, Java, TypeScript, Vue, Nuxt, Docker, Linux, Git, GitHub Actions, Azure, VS Code" />
+</p>
 
-**[Querido Diário](https://github.com/okfn-brasil/querido-diario)**, by Open Knowledge Brasil: I have two fixes under review in this project that opens up Brazil's official gazettes ([#1588](https://github.com/okfn-brasil/querido-diario/pull/1588), [#1589](https://github.com/okfn-brasil/querido-diario/pull/1589)).<br>
-`Python` `Scrapy`
+<p align="center">Plus the ones without a cute icon: LightGBM, XGBoost, Optuna, SQL Server, Power BI, Power Automate, NetworkX, GeoPandas and EPANET.</p>
 
-**[bewear](https://github.com/TekhneDev/bewear)**: a full-stack fashion store with login, cart and Stripe checkout. [See it live](https://bewear.onrender.com).<br>
-`Next.js` `TypeScript` `PostgreSQL`
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=TekhneDev&theme=dracula&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
-## Toolbox
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" alt="" width="25" height="25" /> How I got here
 
-| Area | Tools and methods |
-| :-- | :-- |
-| **Machine learning** | scikit-learn, LightGBM, XGBoost, Optuna |
-| **Statistics** | hypothesis testing, bootstrap, CUSUM, time series |
-| **Data engineering** | Python, SQL, pandas, SQL Server, PostgreSQL, MySQL, SCADA |
-| **Networks and geodata** | NetworkX, GeoPandas, EPANET |
-| **BI and automation** | Power BI, DAX, Power Query, Power Automate, SharePoint |
-| **Delivery** | FastAPI, Flask, Streamlit, Docker, pytest, GitHub Actions |
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" alt="" width="25" height="25" /> MBA in Artificial Intelligence, Data Science and Big Data (PUC-RS)<br>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="" width="25" height="25" /> BSc in Computer Science (UDF), plus a degree in Systems Analysis and Development (UAM)<br>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="" width="25" height="25" /> Started as a data intern at EBSERH, leading Power BI dashboards that covered 41 university hospitals
 
-## Background
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Smiling%20Cat%20with%20Heart-Eyes.png" alt="" width="25" height="25" /> Fun facts
 
-- **MBA in Artificial Intelligence, Data Science and Big Data**, PUC-RS
-- **BSc in Computer Science**, UDF
-- **Degree in Systems Analysis and Development**, UAM
-- Before Concremat: data analysis intern at EBSERH, where I led Power BI dashboards covering equipment across 41 university hospitals
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Motorcycle.png" alt="" width="25" height="25" /> I'm a gearhead, and I **love** riding motorcycles. The scene up there is basically a documentary.<br>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Cat.png" alt="" width="25" height="25" /> Jorge is real. He is a cat, he is amazing, and he does not have a license.<br>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Camera%20with%20Flash.png" alt="" width="25" height="25" /> I shoot photos for fun: come see them on [VSCO](https://vsco.co/carlammariana/gallery).
 
-## Away from the keyboard
-
-I ride motorcycles, [take photographs](https://vsco.co/carlammariana/gallery), and answer to a cat named Jorge.
-
----
-
-Working on a hard data problem? **[Write to me](mailto:tekhnedev@outlook.com)**, in English or Portuguese.
+<div align="center">
+  <img height="150" src="https://media.giphy.com/media/HBfRwUx1OUxySiu27N/giphy.gif" alt="" />
+  <br><br>
+  <b>Got a messy dataset? <a href="mailto:tekhnedev@outlook.com">Send it my way.</a></b>
+</div>
