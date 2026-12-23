@@ -72,6 +72,10 @@ I write articles for **Medium** and **DEV Community**, turning what I learn abou
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Star-Struck.png" alt="" width="25" height="25" /> What teammates say
 
+> What struck me most was her curiosity about the results. Carla was not satisfied with just seeing the final number. She wanted to understand what was behind it, she questioned and investigated, and that made the team's analyses more consistent.
+>
+> **Hevenicio Silva**, Data Scientist, AI Developer
+
 > When I joined the team, Carla was one of the people who helped me most to settle in, always showing patience, empathy and willingness to share knowledge.
 >
 > **G. J. Oliveira**, Web Software Developer
@@ -80,7 +84,7 @@ I write articles for **Medium** and **DEV Community**, turning what I learn abou
 >
 > **Wellington Saraiva Barros**, Data Analyst, Data Engineering
 
-<sub>LinkedIn recommendations, translated from Portuguese. [Read them in full](https://tekhnedev.github.io/portofolio-developer-automation-cientista/#depoimentos).</sub>
+<sub>LinkedIn recommendations, translated from Portuguese. [Read more](https://tekhnedev.github.io/portofolio-developer-automation-cientista/#depoimentos).</sub>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Smiling%20Cat%20with%20Heart-Eyes.png" alt="" width="25" height="25" /> Fun facts
 

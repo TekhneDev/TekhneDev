@@ -72,6 +72,10 @@ Escrevo artigos para o **Medium** e a **DEV Community**, transformando o que apr
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Star-Struck.png" alt="" width="25" height="25" /> O que dizem os colegas
 
+> O que mais me chamou a atenção foi a curiosidade dela sobre os resultados. A Carla não se contentava em ver o número final. Ela queria entender o que estava por trás dele, questionava e investigava, e isso deixava as análises do time mais consistentes.
+>
+> **Hevenicio Silva**, Cientista de Dados, Desenvolvedor de IA
+
 > Quando entrei na equipe, Carla foi uma das pessoas que mais me ajudou no processo de adaptação, sempre demonstrando paciência, empatia e disposição para compartilhar conhecimento.
 >
 > **G. J. Oliveira**, Web Software Developer
@@ -80,7 +84,7 @@ Escrevo artigos para o **Medium** e a **DEV Community**, transformando o que apr
 >
 > **Wellington Saraiva Barros**, Analista de Dados, Engenharia de Dados
 
-<sub>Recomendações do LinkedIn. [Leia na íntegra](https://tekhnedev.github.io/portofolio-developer-automation-cientista/#depoimentos).</sub>
+<sub>Recomendações do LinkedIn. [Leia mais](https://tekhnedev.github.io/portofolio-developer-automation-cientista/#depoimentos).</sub>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Smiling%20Cat%20with%20Heart-Eyes.png" alt="" width="25" height="25" /> Curiosidades
 
