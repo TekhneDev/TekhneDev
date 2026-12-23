@@ -33,11 +33,6 @@ Sou a pessoa que audita os dados *antes* de confiar no modelo. Depois, escrevo o
 
 **[rag-leis](https://github.com/TekhneDev/rag-leis)** responde perguntas sobre três leis brasileiras e cita o artigo. Testei a melhoria óbvia, vi dar errado e publiquei isso também.
 
-<p align="center">
-<a href="https://tekhnedev.github.io/rag-leis/demo/"><img src="https://img.shields.io/badge/Pergunte_à_lei-24507A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Pergunte à lei" /></a>
-<br>Roda no seu navegador. Mostra até uma pergunta que o sistema erra.
-</p>
-
 | | Mais experimentos |
 | :-: | :-- |
 | 🕵️‍♀️ | **[fraud-drift-fairness](https://github.com/TekhneDev/fraud-drift-fairness)** pergunta se um modelo antifraude continua preciso *e* justo quando as pessoas mudam. Sete estratégias, 1 milhão de solicitações e detectores de drift escritos do zero em Java. |

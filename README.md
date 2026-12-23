@@ -33,11 +33,6 @@ I'm the person who audits the data *before* trusting the model. Then I write the
 
 **[rag-leis](https://github.com/TekhneDev/rag-leis)** answers questions about three Brazilian laws and cites the article. I tested the obvious upgrade, watched it fail, and published that too.
 
-<p align="center">
-<a href="https://tekhnedev.github.io/rag-leis/demo/?lang=en"><img src="https://img.shields.io/badge/Ask_the_law-24507A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Ask the law" /></a>
-<br>Runs in your browser. It even shows you a question it gets wrong.
-</p>
-
 | | More experiments |
 | :-: | :-- |
 | 🕵️‍♀️ | **[fraud-drift-fairness](https://github.com/TekhneDev/fraud-drift-fairness)** asks if a fraud model stays accurate *and* fair as people change. Seven strategies, 1 million applications, drift detectors written from scratch in Java. |
