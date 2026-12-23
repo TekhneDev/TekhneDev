@@ -88,22 +88,6 @@ Escrevo artigos para o **Medium** e a **DEV Community**, transformando o que apr
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Cat.png" alt="" width="25" height="25" /> O Jorge existe. Ele é um gato, é incrível e não tem habilitação.<br>
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Camera%20with%20Flash.png" alt="" width="25" height="25" /> Fotografo por diversão: veja no [VSCO](https://vsco.co/carlammariana/gallery).
 
-<details>
-<summary><b>🐾 Code review do Jorge</b> (clique por sua conta e risco)</summary>
-<br>
-
-| Arquivo | Comentário do @​jorge | Veredito |
-| :-- | :-- | :-- |
-| `rag-leis` | A busca híbrida derrubou a nota de 85% para 56%. Eu também derrubo coisas sem motivo. Me senti representado. | 😼 Aprovado |
-| `fraud-drift-fairness` | Uma das estratégias treina uma vez e nunca mais se atualiza. Enfim um algoritmo com a minha ética de trabalho. | 😽 Aprovado |
-| `semaforo-inteligente-fuzzy` | Lógica fuzzy, ou seja, felpuda. É claramente sobre mim. Cadê meus royalties? | 🙀 Precisa conversar |
-| `HidroFlux` | Dez sistemas de abastecimento e meu potinho não está em nenhum. | 😾 Mudanças pedidas |
-| `tests/` | Mais de 1.700 testes automatizados. Nenhum verifica se já me deram comida. | 😾 Mudanças pedidas |
-
-**Resumo:** 2 aprovações, 2 pedidos de mudança, 1 soneca. Merge bloqueado até chegar o atum.
-
-</details>
-
 <br>
 
 <div align="center">

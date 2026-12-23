@@ -88,22 +88,6 @@ I write articles for **Medium** and **DEV Community**, turning what I learn abou
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Cat.png" alt="" width="25" height="25" /> Jorge is real. He is a cat, he is amazing, and he does not have a license.<br>
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Camera%20with%20Flash.png" alt="" width="25" height="25" /> I shoot photos for fun: come see them on [VSCO](https://vsco.co/carlammariana/gallery).
 
-<details>
-<summary><b>🐾 Jorge's code review</b> (click at your own risk)</summary>
-<br>
-
-| File | Comment from @​jorge | Verdict |
-| :-- | :-- | :-- |
-| `rag-leis` | Hybrid search knocked the score from 85% to 56%. I also knock things down for no reason. I felt seen. | 😼 Approved |
-| `fraud-drift-fairness` | One strategy trains once and never updates again. Finally, an algorithm with my work ethic. | 😽 Approved |
-| `semaforo-inteligente-fuzzy` | Fuzzy logic. Clearly written about me. Where are my royalties? | 🙀 Needs discussion |
-| `HidroFlux` | Ten water supply systems and my bowl is not in any of them. | 😾 Changes requested |
-| `tests/` | More than 1,700 automated tests. Not one checks if I have been fed. | 😾 Changes requested |
-
-**Overall:** 2 approvals, 2 changes requested, 1 nap. Merge blocked until tuna.
-
-</details>
-
 <br>
 
 <div align="center">
